@@ -1,0 +1,140 @@
+:root {
+  /* Brand */
+  --brand-25: #f5f8ff;
+  --brand-50: #eff4ff;
+  --brand-100: #d1e0ff;
+  --brand-200: #b2ccff;
+  --brand-500: #2970ff;
+  --brand-600: #155eef;
+  --brand-700: #004eeb;
+  --brand-900: #00359e;
+
+  /* Neutrals */
+  --gray-25: #fcfcfd;
+  --gray-50: #f9fafb;
+  --gray-100: #f2f4f7;
+  --gray-200: #eaecf0;
+  --gray-300: #d0d5dd;
+  --gray-400: #98a2b3;
+  --gray-500: #667085;
+  --gray-600: #475467;
+  --gray-700: #344054;
+  --gray-800: #1d2939;
+  --gray-900: #101828;
+
+  /* Semantic */
+  --success-50: #ecfdf3;
+  --success-100: #d1fadf;
+  --success-600: #039855;
+  --success-700: #027a48;
+  --warning-50: #fffaeb;
+  --warning-100: #fef0c7;
+  --warning-500: #f79009;
+  --warning-700: #b54708;
+  --error-50: #fef3f2;
+  --error-100: #fee4e2;
+  --error-600: #d92d20;
+  --error-700: #b42318;
+
+  /* Code */
+  --code-bg: #0c1322;
+  --code-line: #16213a;
+  --code-fg: #d7deea;
+  --code-muted: #6b7a93;
+  --code-keyword: #7cb7ff;
+  --code-string: #f5c76a;
+  --code-number: #8fe3b4;
+  --code-func: #e3a4f0;
+
+  /* Type */
+  --font-display: 'Plus Jakarta Sans Variable', 'Segoe UI', system-ui, sans-serif;
+  --font-body: 'Inter Variable', 'Segoe UI', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono Variable', ui-monospace, Consolas, monospace;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-md: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --display-xs: 1.5rem;
+  --display-sm: 1.875rem;
+  --display-md: 2.25rem;
+  --display-lg: 3rem;
+
+  /* Shape */
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --shadow-xs: 0 1px 2px rgba(16, 24, 40, 0.05);
+  --shadow-sm: 0 1px 3px rgba(16, 24, 40, 0.1), 0 1px 2px rgba(16, 24, 40, 0.06);
+  --shadow-lg: 0 12px 16px -4px rgba(16, 24, 40, 0.08), 0 4px 6px -2px rgba(16, 24, 40, 0.03);
+  --ring: 0 0 0 4px var(--brand-100);
+
+  --sidebar-w: 264px;
+  --topbar-h: 64px;
+
+  /* Theme helpers: cards are --surface; pastel colours are mixed --tint into the surface; dark text keeps --ink of its colour. */
+  --surface: #ffffff;
+  --surface-raised: #ffffff;
+  --page: var(--gray-50);
+  --scrim: rgba(16, 24, 40, 0.45);
+  --tint: 100%;
+  --ink: 100%;
+  --inverse: #101828;
+  color-scheme: light;
+}
+
+/* ---------------------------------------------------------------- dark theme */
+:root[data-theme='dark'] {
+  --brand-25: #0f1830;
+  --brand-50: #13203f;
+  --brand-100: #1b2d58;
+  --brand-200: #284282;
+  --brand-500: #5b8cff;
+  --brand-600: #3d74ff;
+  --brand-700: #8cb0ff;
+  --brand-900: #c4d6ff;
+
+  --gray-25: #0d1220;
+  --gray-50: #0a0f1c;
+  --gray-100: #1a2234;
+  --gray-200: #252f44;
+  --gray-300: #364057;
+  --gray-400: #5d6880;
+  --gray-500: #8b95a9;
+  --gray-600: #a3adbf;
+  --gray-700: #c2c9d6;
+  --gray-800: #dde2ea;
+  --gray-900: #f1f4f9;
+
+  --success-50: #0c2a1d;
+  --success-100: #12432f;
+  --success-600: #32d583;
+  --success-700: #6ce9a6;
+  --warning-50: #2a1f0c;
+  --warning-100: #43310f;
+  --warning-500: #fdb022;
+  --warning-700: #fec84b;
+  --error-50: #2c1313;
+  --error-100: #4b1d1a;
+  --error-600: #f97066;
+  --error-700: #fda29b;
+
+  --code-bg: #060a14;
+  --code-line: #121b30;
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.45), 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-lg: 0 12px 24px -6px rgba(0, 0, 0, 0.55), 0 4px 8px -2px rgba(0, 0, 0, 0.35);
+  --ring: 0 0 0 4px rgba(61, 116, 255, 0.35);
+
+  --surface: #121a2b;
+  --surface-raised: #182136;
+  --page: var(--gray-50);
+  --scrim: rgba(0, 0, 0, 0.6);
+  --tint: 14%;
+  --ink: 22%;
+  --inverse: #2a3753;
+  color-scheme: dark;
+}
